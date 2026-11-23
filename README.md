@@ -21,7 +21,6 @@ I create fast, modern, and beautiful web applications.
 
 ### 📬 Contact Me
 - Telegram: [@max545dev](https://t.me/max545dev)
-- LinkedIn: [in/maxvodyanov](https://linkedin.com/in/maxvodyanov)
 - Instagram: [@max545dev](https://instagram.com/max545dev)
 - X (Twitter): [@maks545dev](https://x.com/maks545dev)
 
