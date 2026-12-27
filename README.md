@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Max Vodyanov (max545dev)
+# 👋 Hi, I'm Max
 
 **Frontend / Full-stack developer**
 I create fast, modern, and beautiful web applications.
